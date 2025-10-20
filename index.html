@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Памятка: времена ENG + генератор промпта</title>
+    <meta name="description"
+        content="Минималистичная памятка по временам английского и генератор промпта для проверки предложений ИИ.">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#111827">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:;">
+</head>
+
+<body>
+    <div class="wrap">
+        <header>
+            <div class="logo">EN</div>
+            <div>
+                <h1>Памятка: времена (English) + генератор промпта</h1>
+                <p class="lead">Минималистичный UI: объяснения времен, шаблоны и генератор промпта для проверки
+                    предложений ИИ.</p>
+            </div>
+        </header>
+        <main>
+            <section class="card left">
+                <h2 class="section-title">Краткая памятка по временам</h2>
+                <div class="tenses" id="tenses"></div>
+                <hr class="divider">
+                <div class="muted">Нажимай на время, чтобы автоматически вставить шаблон в форму справа.</div>
+            </section>
+            <aside class="right">
+                <div class="card">
+                    <label for="sentence">Введи предложение (английский):</label>
+                    <input id="sentence" type="text" placeholder="I have been learning English...">
+                    <label for="tenseSelect">Выбери время:</label>
+                    <select id="tenseSelect"></select>
+                    <label for="options">Опции проверки (выходной промпт для ИИ):</label>
+                    <textarea
+                        id="options">Проверь это предложение на правильность использования указанного времени, орфографию и стилистическую корректность. Дай: 1) краткий ответ — корректно/некорректно; 2) если некорректно — исправленную версию; 3) объяснение ошибки и правило коротко.</textarea>
+                    <div class="row">
+                        <button id="generate">Сгенерировать промпт</button>
+                        <button id="copy" class="small">Скопировать</button>
+                        <button id="fillSample" class="small">Пример</button>
+                    </div>
+                    <label class="muted">Сформированный промпт:</label>
+                    <div id="output" class="prompt-output">Здесь появится промпт...</div>
+                    <div class="tools">
+                        <button id="export" class="small">Экспорт</button>
+                        <button id="share" class="small">Поделиться</button>
+                    </div>
+                    <footer>
+                        <strong>Как использовать:</strong> выбери время → введи предложение → нажми «Сгенерировать».
+                        Копируй промпт в ChatGPT/Claude.
+                    </footer>
+                </div>
+                <div class="card">
+                    <h3>Добавить на рабочий стол (Android)</h3>
+                    <ol class="muted">
+                        <li>Открой страницу в Chrome.</li>
+                        <li>Меню (⋮) → Add to Home screen.</li>
+                        <li>Подтверди.</li>
+                    </ol>
+                </div>
+            </aside>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

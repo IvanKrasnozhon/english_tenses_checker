@@ -1,0 +1,169 @@
+body {
+    margin: 0;
+    padding: 28px;
+    font-family: Inter, ui-sans-serif, system-ui;
+    background: #0f1724;
+    color: #e6eef8
+}
+
+.wrap {
+    max-width: 980px;
+    margin: auto
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px
+}
+
+.logo {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #60a5fa, #7dd3fc);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #04203a;
+    font-weight: 700
+}
+
+.lead {
+    color: #94a3b8;
+    font-size: 13px
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 420px;
+    gap: 20px
+}
+
+@media(max-width:880px) {
+    main {
+        grid-template-columns: 1fr
+    }
+
+    .right {
+        order: 2
+    }
+}
+
+.card {
+    background: #0b1220;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 6px 24px rgba(2, 6, 23, 0.6)
+}
+
+.tenses {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px
+}
+
+@media(max-width:600px) {
+    .tenses {
+        grid-template-columns: 1fr
+    }
+}
+
+.tense {
+    background: rgba(255, 255, 255, 0.04);
+    padding: 12px;
+    border-radius: 12px;
+    cursor: pointer
+}
+
+.tense h3 {
+    margin: 0;
+    font-size: 13px
+}
+
+.tense p {
+    margin: 4px 0;
+    color: #94a3b8;
+    font-size: 12px
+}
+
+label {
+    font-size: 13px;
+    color: #94a3b8;
+    display: block;
+    margin: 10px 0 6px
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    background: transparent;
+    color: inherit;
+    border: 1px solid rgba(255, 255, 255, 0.04)
+}
+
+textarea {
+    min-height: 100px
+}
+
+button {
+    background: #60a5fa;
+    color: #04203a;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 12px;
+    cursor: pointer
+}
+
+.small {
+    font-size: 12px;
+    padding: 8px 10px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #94a3b8
+}
+
+.prompt-output {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 13px;
+    white-space: pre-wrap;
+    margin-top: 4px
+}
+
+footer {
+    margin-top: 10px;
+    color: #94a3b8;
+    font-size: 12px
+}
+
+/* Стили для выпадающего списка */
+select {
+  background-color: #1e293b; /* Тёмно-синий фон под общий стиль */
+  color: #e2e8f0;            /* Светлый текст */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 10px;
+  width: 100%;
+  appearance: none;          /* убираем стандартную стрелку (по желанию) */
+  cursor: pointer;
+}
+
+/* Стиль опций внутри дропдауна */
+select option {
+  background-color: #1e293b;
+  color: #e2e8f0;
+}
+
+/* При фокусе (клик или Tab) */
+select:focus {
+  outline: none;
+  border-color: #60a5fa; /* подсветка голубым при фокусе */
+  box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.3);
+}
